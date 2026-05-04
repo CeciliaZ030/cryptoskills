@@ -22,6 +22,12 @@
       "category": "Infrastructure"
     },
     {
+      "name": "aomi",
+      "source": "./skills/aomi",
+      "description": "Aomi CLI — natural-language to executable on-chain transactions via an agent. Send a prompt like 'swap 1 ETH for USDC' and the agent stages calldata, simulates as a batch, and returns a queued tx for you to sign. Account-abstraction-first signing (EIP-7702 on mainnet, ERC-4337 on L2s) with EOA fallback. Covers swaps, lending, bridging, staking, perps, and CEX read across 25+ apps (Uniswap, Aave, CCTP, Across, Lido, GMX, Polymarket, Binance, etc.) on Ethereum, Polygon, Arbitrum, Base, Optimism, and more. Use when an agent should drive on-chain actions through a CLI rather than constructing calldata directly. Triggers: aomi, agent CLI, natural-language transaction, intent execution, simulate-then-sign.",
+      "category": "AI Agents"
+    },
+    {
       "name": "aptos",
       "source": "./skills/aptos",
       "description": "Aptos Move-based L1 development — Move modules with global storage, resource accounts, Aptos SDK (@aptos-labs/ts-sdk), Coin standard, Token V2 (Digital Assets), view functions, multi-agent transactions, gas estimation, and Block-STM parallel execution.",
@@ -493,7 +499,7 @@
       "name": "solidity-auditor",
       "source": "./skills/solidity-auditor",
       "description": "Security audit of Solidity code while you develop. Trigger on \"audit\", \"check this contract\", \"review for security\". Modes - default (full repo), DEEP (+ adversarial reasoning), or a specific filename.",
-      "category": "Security"
+      "category": "Uncategorized"
     },
     {
       "name": "solidity-security",
